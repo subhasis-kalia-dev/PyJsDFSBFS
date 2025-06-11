@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Graph Traversal Visualizer (DFS/BFS)</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Graph Traversal Visualizer (DFS/BFS)</h2>
+    <div>
+        <label>Algorithm:
+            <select id="algorithm">
+                <option value="DFS">DFS</option>
+                <option value="BFS">BFS</option>
+            </select>
+        </label>
+        <label>Start Node:
+            <select id="startNode"></select>
+        </label>
+        <button onclick="runTraversal()">Run</button>
+        <button onclick="resetGraph()">Reset</button>
+    </div>
+    <canvas id="graphCanvas" width="600" height="400"></canvas>
+    <div id="result"></div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
